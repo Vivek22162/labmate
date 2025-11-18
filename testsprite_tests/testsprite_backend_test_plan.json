@@ -1,0 +1,52 @@
+[
+  {
+    "id": "TC001",
+    "title": "health check endpoint returns service and metrics status",
+    "description": "Verify that the /health GET endpoint returns the overall service health status including database and redis connectivity, and provides metrics such as total requests, average response time, and error rate."
+  },
+  {
+    "id": "TC002",
+    "title": "api health check returns api status and version",
+    "description": "Verify that the /api/health GET endpoint returns the API service status along with the current version of the API."
+  },
+  {
+    "id": "TC003",
+    "title": "user signup with valid data creates new user",
+    "description": "Test the /api/basic-auth/signup POST endpoint with valid email, name, and password to ensure a new user account is created successfully and returns user details."
+  },
+  {
+    "id": "TC004",
+    "title": "user signup with existing email returns error",
+    "description": "Test the /api/basic-auth/signup POST endpoint with an email that is already registered to verify it returns a 400 error indicating email already registered."
+  },
+  {
+    "id": "TC005",
+    "title": "user login with valid credentials succeeds",
+    "description": "Test the /api/basic-auth/login POST endpoint with correct email and password to verify successful login and return of user information."
+  },
+  {
+    "id": "TC006",
+    "title": "user login with invalid credentials returns unauthorized",
+    "description": "Test the /api/basic-auth/login POST endpoint with incorrect email or password to verify it returns a 401 error indicating invalid credentials."
+  },
+  {
+    "id": "TC007",
+    "title": "file upload accepts valid docx and pdf files",
+    "description": "Test the /api/upload POST endpoint by uploading valid DOCX and PDF files within size limits to verify successful upload and correct metadata in response."
+  },
+  {
+    "id": "TC008",
+    "title": "file upload rejects invalid file types or oversized files",
+    "description": "Test the /api/upload POST endpoint with invalid file types or files exceeding size limits to verify it returns a 400 error indicating invalid file type or size."
+  },
+  {
+    "id": "TC009",
+    "title": "parse uploaded file extracts tasks and code blocks",
+    "description": "Test the /api/parse/{file_id} GET endpoint with a valid uploaded file ID to verify it returns parsed tasks including question text, code snippets, and screenshot requirements."
+  },
+  {
+    "id": "TC010",
+    "title": "execute code blocks and generate screenshots with theme",
+    "description": "Test the /api/run POST endpoint by submitting selected code block task IDs and a theme to verify code execution in sandboxed environment and generation of screenshots with correct output and status."
+  }
+]
